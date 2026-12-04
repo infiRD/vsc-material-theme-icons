@@ -13,6 +13,17 @@ The original creator of the extension is doing something fishy, so I've decided 
 
 Feel free to contribute - I'll try not to forget about this project.
 
+## Usage
+
+Build and install locally
+
+```bash
+npm install
+npm run build
+npx @vscode/vsce package
+code --install-extension vscode-material-theme-icons-4.0.2.vsix --force
+```
+
 ## License
 
 This project is licensed under the Apache 2.0 license. See the [LICENSE](LICENSE) file for details.
