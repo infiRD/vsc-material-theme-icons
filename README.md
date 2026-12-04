@@ -21,7 +21,7 @@ Build and install locally
 npm install
 npm run build
 npx @vscode/vsce package
-code --install-extension vscode-material-theme-icons-4.0.2.vsix --force
+code --install-extension vscode-material-theme-icons-4.0.3.vsix --force
 ```
 
 ## License
